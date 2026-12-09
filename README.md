@@ -6,6 +6,7 @@ ref-check 是一个用于规范 BibTeX 参考文献的 agent skill。它核对�
 
 ## News
 
+- **2026-12-09** — Initial release.
 - **2026-12-01** — Initial version for Codex and Claude Code.
 
 ## Installation
