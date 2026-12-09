@@ -1,0 +1,85 @@
+{
+  "description": "Editable AI, machine-learning, NLP, computer-vision, and medical-imaging venue conventions. These are review suggestions, not publisher requirements or a complete CCF ranking list.",
+  "venues": [
+    {
+      "type": "inproceedings",
+      "name": "International Conference on Learning Representations (ICLR)",
+      "match": [".*International Conference on Learning Representations.*", "ICLR(?: ?[0-9]{4})?"]
+    },
+    {
+      "type": "inproceedings",
+      "name": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "match": [".*International Conference on Computer Vision(?: \\(ICCV\\))?", "ICCV(?: ?[0-9]{4})?"]
+    },
+    {
+      "type": "inproceedings",
+      "name": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "match": [".*Conference on Computer Vision and Pattern Recognition.*", "CVPR(?: ?[0-9]{4})?"]
+    },
+    {
+      "type": "inproceedings",
+      "name": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+      "match": [".*International Symposium on Biomedical Imaging.*", "ISBI(?: ?[0-9]{4})?"]
+    },
+    {
+      "type": "inproceedings",
+      "name": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "match": ["Advances in Neural Information Processing Systems.*", "(?:NeurIPS|NIPS)(?: ?[0-9]{4})?"]
+    },
+    {
+      "type": "inproceedings",
+      "name": "Proceedings of the International Conference on Machine Learning (ICML)",
+      "match": [".*International Conference on Machine Learning(?: \\(ICML(?:[ -]?[0-9]{4})?\\))?(?:[ ,:-]*[0-9]{4})?", "(?:[0-9]{4} )?ICML(?:[ '-]?[0-9]{2,4})?"],
+      "source_url": "https://proceedings.mlr.press/v202/li23q.html"
+    },
+    {
+      "type": "inproceedings",
+      "name": "Proceedings of the Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "match": [".*Annual Meeting of the Association for Computational Linguistics(?: \\(ACL(?:[ -]?[0-9]{4})?\\))?(?:[ ,:-]*[0-9]{4})?", "(?:[0-9]{4} )?ACL(?:[ '-]?[0-9]{2,4})?"],
+      "source_url": "https://aclanthology.org/events/acl-2023/"
+    },
+    {
+      "type": "inproceedings",
+      "name": "Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "match": [".*(?:Conference on )?Empirical Methods in Natural Language Processing(?: \\(EMNLP(?:[ -]?[0-9]{4})?\\))?(?:[ ,:-]*[0-9]{4})?", "(?:[0-9]{4} )?EMNLP(?:[ '-]?[0-9]{2,4})?"],
+      "source_url": "https://aclanthology.org/events/emnlp-2023/"
+    },
+    {
+      "type": "inproceedings",
+      "name": "International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)",
+      "match": [".*Medical Image Computing and Computer[ -]Assisted Intervention(?: \\(MICCAI(?:[ -]?[0-9]{4})?\\)|[ –-]+MICCAI(?:[ -]?[0-9]{4})?)?(?:[ ,:-]*[0-9]{4})?", "(?:[0-9]{4} )?MICCAI(?:[ '-]?[0-9]{2,4})?"],
+      "source_url": "https://conferences.miccai.org/2025/files/downloads/MICCAI2025-Main-Conference-Detailed-Program.pdf"
+    },
+    {
+      "type": "inproceedings",
+      "name": "Proceedings of the International Joint Conference on Artificial Intelligence (IJCAI)",
+      "match": [".*International Joint Conference on Artificial Intelligence(?: \\(IJCAI(?:[ -]?[0-9]{4})?\\))?(?:[ ,:-]*[0-9]{4})?", "(?:[0-9]{4} )?IJCAI(?:[ '-]?[0-9]{2,4})?"],
+      "source_url": "https://www.ijcai.org/proceedings/2023/"
+    },
+    {
+      "type": "inproceedings",
+      "name": "European Conference on Computer Vision (ECCV)",
+      "match": [".*European Conference on Computer Vision(?: \\(ECCV(?:[ -]?[0-9]{4})?\\))?(?:[ ,:-]*[0-9]{4})?", "Computer Vision[ –-]+ECCV(?: ?[0-9]{4})?", "(?:[0-9]{4} )?ECCV(?:[ '-]?[0-9]{2,4})?"],
+      "source_url": "https://link.springer.com/conference/eccv"
+    },
+    {
+      "type": "inproceedings",
+      "name": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)",
+      "match": [".*AAAI Conference on Artificial Intelligence(?: \\(AAAI(?:[ -]?[0-9]{4})?\\))?(?:[ ,:-]*[0-9]{4})?", "(?:[0-9]{4} )?AAAI(?:[ '-]?[0-9]{2,4})?"],
+      "source_url": "https://aaai.org/conference/aaai/"
+    },
+    {
+      "type": "inproceedings",
+      "name": "International Conference on Information Processing in Medical Imaging (IPMI)",
+      "match": [".*Information Processing in Medical Imaging(?: \\(IPMI(?:[ -]?[0-9]{4})?\\)|[ –-]+IPMI(?:[ -]?[0-9]{4})?)?(?:[ ,:-]*[0-9]{4})?", "(?:[0-9]{4} )?IPMI(?:[ '-]?[0-9]{2,4})?"],
+      "source_url": "https://link.springer.com/conference/ipmi"
+    }
+  ],
+  "publisher_names": ["PMLR", "IEEE", "ACM", "Springer", "Springer Nature", "Association for Computational Linguistics", "Curran Associates, Inc."],
+  "journal_names": ["Medical Image Analysis", "Nature Methods", "Nature Machine Intelligence", "Nature Communications", "Scientific Data", "Biomedical Optics Express", "IEEE Transactions on Medical Imaging", "IEEE Transactions on Pattern Analysis and Machine Intelligence", "IEEE Reviews in Biomedical Engineering"],
+  "protected_terms": [
+    "SAM", "MedSAM", "MedSAM2", "MedSAM3", "ProtoSAM", "BEiT", "ViT", "DeiT",
+    "DINO", "DINOv2", "DINOv3", "Rad-DINO", "CLIP", "BiomedCLIP", "SigLIP", "MedSigLIP",
+    "UniverSeg", "MultiverSeg", "EHRSHOT", "RETOUCH", "ISIC", "OCT", "CT", "MRI", "PET"
+  ]
+}

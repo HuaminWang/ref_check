@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.ref-check/
+audit.json
+evidence.json
+changes.json
+*.aux
+*.bcf
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.log
+*.pdf

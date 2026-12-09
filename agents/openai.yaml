@@ -1,0 +1,4 @@
+interface:
+  display_name: "ref_check"
+  short_description: "Verify and normalize cited BibTeX references"
+  default_prompt: "Use $ref-check to audit my cited references, verify published versions, and show proposed changes."
