@@ -10,13 +10,16 @@ ref-check 是一个用于规范 BibTeX 参考文献的 agent skill。它核对�
 - **2026-12-01** — Initial version for Codex and Claude Code.
 
 ## Installation
+
 **Recommended:** Simply ask Codex or Claude Code:
 
 ```text
-Install the ref-check skill from https://github.com/HuaminWang/ref_check using the repository's installer.
+Install the ref-check skill from https://github.com/HuaminWang/ref_check
+using the repository's installer.
 ```
 
-Requires Python 3.10+. Download or clone this repository, then run from its root:
+**Manual installation:** Requires Python 3.10+. Download or clone this
+repository, then run the following command from the repository root:
 
 **Linux / macOS / SSH**
 
@@ -30,7 +33,9 @@ python3 scripts/install.py --write
 python scripts/install.py --write
 ```
 
-Paths are detected automatically; no environment setup is needed. Both agents link to one shared copy in `~/.agents/skills/ref-check`. Restart the agent session if the skill does not appear.
+Paths are detected automatically; no environment setup is needed.
+Both agents link to one shared copy in `~/.agents/skills/ref-check`.
+Restart the agent session if the skill does not appear.
 
 ## Usage
 
