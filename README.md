@@ -1,4 +1,4 @@
-# ref-check
+# Ref-check
 
 ref-check is an agent skill for accurate, consistent BibTeX references. It verifies publication details, checks entry types and missing fields, standardizes venue names, and protects title capitalization. Enjoy cleaner references and get started!
 
